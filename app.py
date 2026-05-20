@@ -1,1 +1,2 @@
-git commit -m "first upload"
+print("Hello Git")
+print("New Updated")
