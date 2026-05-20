@@ -1,0 +1,54 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#111827;
+}
+
+/* Navbar */
+
+nav{
+    background:red;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:20px;
+}
+
+/* Hero Section */
+
+.hero{
+    background:rgb(255, 255, 255);
+    padding:100px;
+    text-align:center;
+    margin:40px;
+    border-radius:20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:25px;
+}
+
+.hero button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+}
+
+/* Footer */
+
+footer{
+    background:red blue;
+    color:rgb(0, 119, 255);
+    text-align:center;
+    padding:20px;
+}
